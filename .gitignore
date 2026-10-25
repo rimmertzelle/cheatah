@@ -1,0 +1,20 @@
+.idea
+
+# Cache for twig
+cache/
+
+# Composer stuff
+vendor/
+composer.lock
+.deptrac.cache
+
+# Frontend
+frontend/node_modules/
+public/build/
+
+# User level
+.env
+*.sqlite
+
+.DS_Store
+Thumbs.db
